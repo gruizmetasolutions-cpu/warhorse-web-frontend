@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { ShieldCheck, Mail, MapPin } from 'lucide-react';
+import { ShieldCheck, Mail, MapPin, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export const Footer: React.FC = () => {
@@ -58,9 +58,18 @@ export const Footer: React.FC = () => {
             <Mail size={16} className="text-[#1A1A1A] shrink-0" />
             {supportEmail.toLowerCase()}
           </a>
-          <div className="flex items-center gap-2 text-sm text-[#595959]">
-            <MapPin size={16} className="text-[#1A1A1A] shrink-0" />
-            {t('footer.locations')}
+          <a href="tel:+526563607215" className="flex items-center gap-2 text-sm text-[#595959] hover:text-[#1A1A1A]">
+            <Phone size={16} className="text-[#1A1A1A] shrink-0" />
+            <span>656-360-7215</span>
+          </a>
+          <div className="flex items-start gap-2 text-xs text-[#595959]">
+            <MapPin size={16} className="text-[#1A1A1A] shrink-0 mt-0.5" />
+            <div>
+              <span className="font-semibold text-[#1A1A1A]">Terminal Cd. Juárez:</span>
+              <p className="text-[11px] leading-tight text-[#595959] mt-0.5">
+                Carretera Casas Grandes # 4251 (KM29), Col. Plazuela de acuña, C.P. 32675
+              </p>
+            </div>
           </div>
         </div>
 

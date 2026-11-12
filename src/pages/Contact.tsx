@@ -4,7 +4,7 @@ import { GlassCard } from '../components/ui/GlassCard';
 import { Input } from '../components/ui/Input';
 import { Select } from '../components/ui/Select';
 import { Button } from '../components/ui/Button';
-import { MapPin, Send, CheckCircle2, Shield, Lock, AlertCircle } from 'lucide-react';
+import { MapPin, Send, CheckCircle2, Shield, Lock, AlertCircle, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export const Contact: React.FC = () => {
@@ -269,15 +269,28 @@ export const Contact: React.FC = () => {
                     RH_MX@WarhorseMexico.com
                   </a>
                 </div>
+
+                <div className="flex flex-col gap-1 pt-2 border-t border-gray-200">
+                  <span className="font-semibold text-gray-500 text-[11px]">Teléfono Directo Terminal</span>
+                  <a href="tel:+526563607215" className="flex items-center gap-1.5 text-emerald-700 font-bold hover:underline">
+                    <Phone size={13} />
+                    656-360-7215
+                  </a>
+                </div>
               </div>
 
             </div>
           </div>
 
-          <div className="flex flex-col gap-3 pt-6 border-t border-gray-200 text-xs">
-            <div className="flex items-center gap-2 text-[#595959]">
-              <MapPin size={16} className="text-[#1A1A1A] shrink-0" />
-              {t('footer.locations')}
+          <div className="flex flex-col gap-2 pt-6 border-t border-gray-200 text-xs">
+            <div className="flex items-start gap-2 text-[#595959]">
+              <MapPin size={16} className="text-[#1A1A1A] shrink-0 mt-0.5" />
+              <div>
+                <span className="font-bold text-[#1A1A1A]">Terminal Cd. Juárez (Patio & Taller):</span>
+                <p className="text-[11px] text-[#595959] leading-tight mt-0.5">
+                  Carretera Casas Grandes # 4251 (KM29), Col. Plazuela de acuña, Cd. Juárez Chih., México. C.P. 32675
+                </p>
+              </div>
             </div>
           </div>
         </GlassCard>

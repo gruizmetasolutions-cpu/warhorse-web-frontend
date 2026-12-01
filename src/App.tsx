@@ -1,4 +1,5 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { ScrollToTop } from './components/layout/ScrollToTop';
 import { Layout } from './components/layout/Layout';
 import { Home } from './pages/Home';
@@ -14,10 +15,28 @@ import { BookLoad } from './pages/BookLoad';
 import { QuotePage } from './pages/QuotePage';
 import { CarrierPage } from './pages/CarrierPage';
 
+function RouteAnalyticsTracker() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const w = window as unknown as { dataLayer?: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({
+      event: 'page_view',
+      page_path: `${location.pathname}${location.search}`,
+      page_location: window.location.href,
+      page_title: document.title,
+    });
+  }, [location.pathname, location.search]);
+
+  return null;
+}
+
 function App() {
   return (
     <Router>
       <ScrollToTop />
+      <RouteAnalyticsTracker />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />

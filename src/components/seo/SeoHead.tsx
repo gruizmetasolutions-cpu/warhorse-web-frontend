@@ -187,6 +187,36 @@ export const SeoHead: React.FC = () => {
     setOrCreateMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
     setOrCreateMeta('meta[name="twitter:description"]', 'name', 'twitter:description', desc);
 
+    // 5. BreadcrumbList JSON-LD
+    let bcEl = document.getElementById('seo-breadcrumb-jsonld') as HTMLScriptElement | null;
+    if (!bcEl) {
+      bcEl = document.createElement('script');
+      bcEl.id = 'seo-breadcrumb-jsonld';
+      bcEl.type = 'application/ld+json';
+      document.head.appendChild(bcEl);
+    }
+    const items = [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: currentLang === 'es' ? 'Inicio' : 'Home',
+        item: 'https://warhorsebrokerage.com/',
+      },
+    ];
+    if (meta.canonicalPath !== '/') {
+      items.push({
+        '@type': 'ListItem',
+        position: 2,
+        name: title.replace(/\s*\|\s*WARHORSE$/i, ''),
+        item: canonicalUrl,
+      });
+    }
+    bcEl.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: items,
+    });
+
   }, [location.pathname, i18n.language]);
 
   return null;

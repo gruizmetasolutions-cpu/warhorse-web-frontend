@@ -95,6 +95,25 @@ function injectRouteMeta(baseHtml, route) {
   const safeTitle = escapeHtml(route.title);
   const safeDesc = escapeHtml(route.desc);
 
+  const breadcrumbJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${BASE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: route.title.replace(/\s*\|\s*WARHORSE$/i, ''),
+        item: canonical,
+      },
+    ],
+  });
+
   return baseHtml
     .replace(/<title>[^<]*<\/title>/i, `<title>${safeTitle}</title>`)
     .replace(
@@ -136,6 +155,10 @@ function injectRouteMeta(baseHtml, route) {
     .replace(
       /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i,
       `<meta name="twitter:description" content="${safeDesc}" />`
+    )
+    .replace(
+      /<\/head>/i,
+      `    <script id="seo-breadcrumb-jsonld" type="application/ld+json">${breadcrumbJsonLd}</script>\n  </head>`
     );
 }
 

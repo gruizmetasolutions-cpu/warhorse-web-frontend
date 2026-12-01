@@ -29,6 +29,8 @@
 - [Logistics Services Overview](https://warhorsebrokerage.com/services): Detailed breakdown of logistics and specialized transport capabilities.
 - [Security & CTPAT Compliance](https://warhorsebrokerage.com/security): Cross-border inspection and security protocols.
 - [Track a Load](https://warhorsebrokerage.com/track): Real-time shipment status lookup.
+- [System Resources Portal](https://warhorsebrokerage.com/resources): Authorized portals for Admin Hub, Driver Hub, Samsara Telemetry, and TMS platforms.
+- [Warhorse HR Hub](https://vacaciones.warhorsebrokerage.com/): Human Resources, employee PTO/vacation requests, and personnel self-service portal.
 - [Contact Directory](https://warhorsebrokerage.com/contact): Direct departmental emails for U.S. and Mexico operations (`POST /api/contact`).
 
 ## Official Contact Directory
@@ -40,3 +42,5 @@
 - **Mexico Human Resources & Recruiting**: rh_mx@warhorsemexico.com
 - **Carrier Onboarding & Helpdesk (U.S.)**: helpdesk@warhorsebrokerage.com / helpdesk@warhorsetransportation.com
 - **Customer Support (Mexico)**: helpdesk@warhorsemexico.com
+
+_Last Updated: 2026-12-01_

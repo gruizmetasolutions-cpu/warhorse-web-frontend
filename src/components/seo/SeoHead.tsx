@@ -124,6 +124,17 @@ function setOrCreateLink(rel: string, href: string) {
   el.setAttribute('href', href);
 }
 
+function setOrCreateAlternateLink(hreflang: string, href: string) {
+  let el = document.querySelector(`link[rel="alternate"][hreflang="${hreflang}"]`) as HTMLLinkElement | null;
+  if (!el) {
+    el = document.createElement('link');
+    el.setAttribute('rel', 'alternate');
+    el.setAttribute('hreflang', hreflang);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('href', href);
+}
+
 export const SeoHead: React.FC = () => {
   const location = useLocation();
   const { i18n } = useTranslation();
@@ -142,7 +153,15 @@ export const SeoHead: React.FC = () => {
     document.documentElement.lang = currentLang;
 
     const path = location.pathname.toLowerCase().replace(/\/$/, '') || '/';
-    const meta = ROUTE_METADATA_MAP[path] || ROUTE_METADATA_MAP['/'];
+    const meta = ROUTE_METADATA_MAP[path];
+
+    if (!meta) {
+      document.title = currentLang === 'es' ? '404 — Página no encontrada | WARHORSE' : '404 — Page Not Found | WARHORSE';
+      setOrCreateMeta('meta[name="robots"]', 'name', 'robots', 'noindex, nofollow');
+      return;
+    }
+
+    setOrCreateMeta('meta[name="robots"]', 'name', 'robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
     const title = currentLang === 'es' ? meta.titleEs : meta.titleEn;
     const desc = currentLang === 'es' ? meta.descEs : meta.descEn;
@@ -151,9 +170,12 @@ export const SeoHead: React.FC = () => {
     // 1. Title
     document.title = title;
 
-    // 2. Standard Meta Tags
+    // 2. Standard Meta Tags + Hreflang Alternates
     setOrCreateMeta('meta[name="description"]', 'name', 'description', desc);
     setOrCreateLink('canonical', canonicalUrl);
+    setOrCreateAlternateLink('en', `${canonicalUrl}?lang=en`);
+    setOrCreateAlternateLink('es', `${canonicalUrl}?lang=es`);
+    setOrCreateAlternateLink('x-default', canonicalUrl);
 
     // 3. Open Graph
     setOrCreateMeta('meta[property="og:title"]', 'property', 'og:title', title);

@@ -14,6 +14,7 @@ import { TrackLoad } from './pages/TrackLoad';
 import { BookLoad } from './pages/BookLoad';
 import { QuotePage } from './pages/QuotePage';
 import { CarrierPage } from './pages/CarrierPage';
+import { NotFound } from './pages/NotFound';
 
 function RouteAnalyticsTracker() {
   const location = useLocation();
@@ -52,6 +53,7 @@ function App() {
           <Route path="quote" element={<QuotePage />} />
           <Route path="carrier" element={<CarrierPage />} />
           <Route path="carriers" element={<CarrierPage />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </Router>

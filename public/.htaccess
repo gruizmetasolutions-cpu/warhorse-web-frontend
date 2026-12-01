@@ -67,9 +67,19 @@ ServerSignature Off
     RewriteCond %{REQUEST_URI} !^/app/
     RewriteRule \.(txt|xml|json|ico|png|jpg|jpeg|webp|svg|webmanifest)$ - [R=404,L]
 
-    # 5) Cualquier otra ruta HTML la resuelve el SPA corporativo en la raíz (React Router).
-    RewriteRule ^ index.html [L]
+    # 5) TKT-WEB-033: Servir metadatos SEO únicos por ruta oficial desde origen
+    RewriteCond %{REQUEST_URI} ^/(about|services|security|contact|apply|resources|quote|carriers|carrier|track|privacy|book-load)/?$ [NC]
+    RewriteCond %{DOCUMENT_ROOT}/_seo/$1.html -f
+    RewriteRule ^(about|services|security|contact|apply|resources|quote|carriers|carrier|track|privacy|book-load)/?$ _seo/$1.html [L,NC]
+
+    # 6) Raíz principal del portal público
+    RewriteRule ^$ index.html [L]
+
+    # 7) Cualquier otra ruta inexistente (incluyendo /styleguide) devuelve 404 real
+    RewriteRule ^ - [R=404,L]
 </IfModule>
+
+ErrorDocument 404 /404.html
 
 <IfModule mod_mime.c>
     AddType text/plain .txt

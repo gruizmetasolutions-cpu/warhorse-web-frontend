@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://warhorsebrokerage.com/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/?lang=en"/>
@@ -12,62 +12,92 @@
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/quote</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/quote?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/quote?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/quote"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/services</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/services?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/services?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/services"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/carriers</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/carriers?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/carriers?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/carriers"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/about</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/about?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/about?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/about"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/security</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/security?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/security?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/security"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/apply</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/apply?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/apply?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/apply"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/contact</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/contact?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/contact?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/contact"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/track</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/track?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/track?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/track"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/resources</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/resources?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/resources?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/resources"/>
   </url>
   <url>
     <loc>https://warhorsebrokerage.com/privacy</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warhorsebrokerage.com/privacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://warhorsebrokerage.com/privacy?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warhorsebrokerage.com/privacy"/>
   </url>
 </urlset>

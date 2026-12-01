@@ -78,6 +78,7 @@ WARHORSE is a premier binational logistics conglomerate and asset-based transpor
 ### 4. Shipment Tracking
 - Public URL: `https://warhorsebrokerage.com/track`
 - Tracking Mechanisms: Samsara satellite reference or bill of lading (BOL) tracking through operations control tower.
+- **Authorized Portals & System Resources** (`/resources`): Includes **Warhorse HR Hub** (`https://vacaciones.warhorsebrokerage.com/`), Admin Hub, Driver Hub, Samsara Telemetry, and TMS platforms.
 
 ---
 
@@ -98,4 +99,4 @@ WARHORSE is a premier binational logistics conglomerate and asset-based transpor
 - **Terminal y Patio de Maniobras**: Ciudad Juárez, Chihuahua, México.
 
 ---
-End of Manifest.
+Last Updated: 2026-12-01 | End of Manifest.

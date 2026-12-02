@@ -38,8 +38,10 @@ export const About: React.FC = () => {
       {/* 2. Hero Visual: Fleet & Trinational Network */}
       <GlassCard className="relative overflow-hidden min-h-[380px] flex flex-col justify-end p-8 md:p-10 border border-gray-200 shadow-xl bg-gray-950">
         <img 
-          src="/images/warhorse-about-yard-fleet-panorama.jpg" 
+          src="/images/warhorse-about-yard-fleet-panorama.webp" 
           alt="Warhorse Heavy Fleet & Cross-Border Logistics" 
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         {/* Deep contrast gradient: preserves full photo color while providing high contrast for white text */}

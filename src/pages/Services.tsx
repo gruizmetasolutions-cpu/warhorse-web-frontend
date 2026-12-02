@@ -70,8 +70,10 @@ export const Services: React.FC = () => {
       <div className="relative rounded-3xl overflow-hidden border border-gray-200 bg-white shadow-md">
         <div className="relative aspect-[21/9] sm:aspect-[2.4/1] w-full overflow-hidden bg-gray-900">
           <img 
-            src="/images/warhorse-services-unit-wh192-53ft.jpg" 
+            src="/images/warhorse-services-unit-wh192-53ft.webp" 
             alt="Warhorse Transportation Unit WH192 + 53ft Trailer T103" 
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover object-center transform hover:scale-[1.02] transition-transform duration-700"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />

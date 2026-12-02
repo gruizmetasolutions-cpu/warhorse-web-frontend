@@ -41,7 +41,7 @@ export const Home: React.FC = () => {
             {/* Protagonist Logo */}
             <div className="relative group my-1">
               <img 
-                src="/logo.png?v=3" 
+                src="/logo.webp?v=3" 
                 alt="WARHORSE" 
                 width={500}
                 height={176}
@@ -210,8 +210,10 @@ export const Home: React.FC = () => {
           {/* Right Column (Uncovered Panoramic Fleet Sunset Photography) */}
           <div className="lg:col-span-6 xl:col-span-6 w-full h-[300px] sm:h-[380px] md:h-[440px] lg:h-[500px] rounded-2xl lg:rounded-3xl overflow-hidden shadow-2xl border border-gray-200 relative group bg-gray-900">
             <img 
-              src="/images/warhorse-home-hero-fleet-sunset.jpg" 
+              src="/images/warhorse-home-hero-fleet-sunset.webp" 
               alt="Warhorse Heavy Freight Fleet at Sunset" 
+              decoding="async"
+              {...({ fetchpriority: "high" } as any)}
               className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700"
             />
           </div>

@@ -16,11 +16,9 @@ ServerSignature Off
     Header always set X-Frame-Options "DENY"
     Header always set Referrer-Policy "no-referrer"
     
-    # No guardar caché de index.html
-    <FilesMatch "index\.html$">
-        Header set Cache-Control "no-cache, no-store, must-revalidate"
-        Header set Pragma "no-cache"
-        Header set Expires 0
+    # Permitir Back/Forward Cache (sin no-store) manteniendo revalidación de nuevas versiones
+    <FilesMatch "\.(html)$">
+        Header set Cache-Control "no-cache, must-revalidate"
     </FilesMatch>
 </IfModule>
 
@@ -93,5 +91,6 @@ ErrorDocument 404 /404.html
     ExpiresByType text/css "access plus 1 year"
     ExpiresByType application/javascript "access plus 1 year"
     ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
 </IfModule>
 AddDefaultCharset UTF-8
